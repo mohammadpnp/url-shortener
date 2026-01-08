@@ -1,0 +1,8 @@
+services:
+  api:
+    image: url-shortener-api:latest
+    environment:
+      APP_ENV: production
+      HTTP_ADDR: ":8080"
+    ports:
+      - "8080:8080"
